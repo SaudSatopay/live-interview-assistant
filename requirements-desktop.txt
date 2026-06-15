@@ -1,0 +1,11 @@
+# Extra dependencies for the desktop overlay (demo_helper.py).
+# Install these IN ADDITION to requirements.txt:
+#   pip install -r requirements.txt -r requirements-desktop.txt
+#
+# Note: tkinter ships with the standard CPython installer on Windows/macOS.
+# On some Linux distros install it separately (e.g. `sudo apt install python3-tk`).
+numpy==2.2.6
+sounddevice==0.5.5
+openai-whisper==20250625
+pyttsx3==2.99
+soundfile==0.13.1

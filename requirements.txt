@@ -1,0 +1,6 @@
+# Core dependencies for the browser tool (interview_chatbot.py)
+fastapi==0.136.1
+uvicorn[standard]==0.46.0
+google-genai==1.73.1
+groq==1.2.0
+python-dotenv==1.2.2
